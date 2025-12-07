@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #111;
+    color: white;
+}
+
+/* Header */
+.header {
+    background: #000;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 120px;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a.active {
+    color: #00c6ff;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(45deg, #005bea, #00c6ff);
+}
+
+/* Results */
+.results-section {
+    text-align: center;
+    padding: 20px;
+}
+
+.result-card {
+    background: #1a1a1a;
+    margin: 15px auto;
+    padding: 20px;
+    width: 320px;
+    border-radius: 10px;
+    border-left: 5px solid #00c6ff;
+}
+
+.update-text {
+    margin-top: 10px;
+    opacity: 0.7;
+}
+
+/* VIP */
+.vip {
+    padding: 20px;
+    text-align: center;
+}
+
+.vip-box {
+    background: #1a1a1a;
+    padding: 20px;
+    margin: 15px auto;
+    width: 320px;
+    border-radius: 10px;
+    border-left: 5px solid gold;
+}
+
+/* Generator */
+.generator {
+    text-align: center;
+    padding: 20px;
+}
+
+.btn {
+    background: #00c6ff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.generated {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+/* Footer */
+footer {
+    margin-top: 30px;
+    background: #000;
+    padding: 15px;
+    text-align: center;
+}

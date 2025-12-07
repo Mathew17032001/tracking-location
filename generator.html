@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucky Number Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <img src="logo.png" class="logo">
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="vip.html">VIP</a>
+        <a class="active" href="generator.html">Generator</a>
+    </nav>
+</header>
+
+<section class="generator">
+    <h1>Lucky Number Generator</h1>
+
+    <button onclick="generateNumbers()" class="btn">Generate</button>
+    <p id="generated" class="generated">Your lucky numbers will appear here</p>
+</section>
+
+<footer>
+    © 2025 UK49 Daily Result
+</footer>
+
+<script>
+function generateNumbers() {
+    let nums = [];
+    while (nums.length < 6) {
+        let n = Math.floor(Math.random() * 49) + 1;
+        if (!nums.includes(n)) nums.push(n);
+    }
+    document.getElementById("generated").innerText =
+        nums.sort((a,b)=>a-b).join(" ");
+}
+</script>
+
+</body>
+</html>
